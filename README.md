@@ -11,7 +11,7 @@ The restaurant ends up calling the customer back to ask what they meant.
 ## What I built
 
 A digital menu a restaurant runs itself, with two sides: the dashboard the owner works in, and the
-menu the guest sees.
+menu the guest sees. Below that, the site that sells it.
 
 ### The owner's side
 
@@ -36,6 +36,13 @@ menu the guest sees.
 - No app to download, and the order arrives on the restaurant's WhatsApp as one structured
   message: order number, items, sizes, add-ons, customer name, phone and delivery address.
 
+### The product's own site
+
+![Naadil site](naadil-site.jpg)
+
+The site a restaurant lands on before it signs up: what Naadil does, the demo menu anyone can open
+without an account, and the plans.
+
 ## How it works
 
 1. The restaurant sends its current menu, in any format: a photo, a PDF, a spreadsheet or text.
@@ -48,8 +55,8 @@ Laravel, PHP, MySQL, installable web app (PWA), WhatsApp order handoff.
 
 ## About the screenshots
 
-Both screenshots are from a demo restaurant with sample data. No real customer names, phone
-numbers or orders appear in them.
+The screenshots are from a demo restaurant with sample data. No real customer names, phone numbers
+or orders appear in them.
 
 ## Why the source is not here
 
