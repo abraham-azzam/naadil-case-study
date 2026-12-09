@@ -15,7 +15,7 @@ menu the guest sees. Below that, the site that sells it.
 
 ### The owner's side
 
-![Naadil owner dashboard](dashboard.png)
+![Naadil owner dashboard](dashboard.jpg)
 
 - Change a price, hide an item, or mark it sold out and it appears on the menu immediately.
 - Delivery zones with fees and minimums, so an order that is too far or too small is caught before
